@@ -34,8 +34,8 @@ Originally designed to shrink **unconstrained-rank LoKr models** (for example, f
 * **safetensors**
 
 ```bash
-git clone [https://github.com/your-username/your-repo.git](https://github.com/your-username/your-repo.git)
-cd your-repo
+git clone https://github.com/PedroPareja/lokr-lora-spectral-compressor.git
+cd lokr-lora-spectral-compressor
 pip install torch safetensors
 ```
 
@@ -155,8 +155,8 @@ Diseñado originalmente para reducir modelos **LoKr entrenados sin restricción 
 * **safetensors**
 
 ```bash
-git clone [https://github.com/tu-usuario/tu-repositorio.git](https://github.com/tu-usuario/tu-repositorio.git)
-cd tu-repositorio
+git clone https://github.com/PedroPareja/lokr-lora-spectral-compressor.git
+cd lokr-lora-spectral-compressor
 pip install torch safetensors
 ```
 
